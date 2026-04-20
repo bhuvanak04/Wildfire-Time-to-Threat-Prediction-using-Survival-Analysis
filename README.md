@@ -27,8 +27,13 @@ To ensure logical consistency (e.g., the probability of a threat at 48h must be 
 * **Monotonicity Constraints:** Post-processing logic using NumPy to enforce logical probability growth.
 * **Clipping:** Prevented extreme probability estimates to improve model generalization.
 
-### 4. Experiment Tracking (Cadence Alignment)
+### 4. Experiment Tracking
 In alignment with professional AI research workflows, I systematically tracked:
 * **Metric Monitoring:** Evaluated performance using Area Under the ROC Curve (AUC) and Brier scores.
 * **Feature Importance:** Analyzed early-incident signals to identify the most predictive variables for rapid fire spread.
+
+## 🛠️ How to Run
+1. Clone the repo: `git clone https://github.com/bhuvanak04/Wildfire-Time-to-Threat-Prediction-using-Survival-Analysis.git`
+2. Install dependencies: `pip install -r requirements.txt`
+3. Open `notebooks/WiDS_Wildfire_Prediction.ipynb` in Jupyter or VS Code.
 
